@@ -71,13 +71,13 @@
             </div>
         </div>
         <ul id="bt" class="list-group list-group-horizontal">
-            <li id="bt-1" class="list-group-item"><a class="ak" href="">Ask</a> </li>
-            <li id="bt-1" class="list-group-item"><a class="ak"  href="">Answer Question</a></li>
-            <li id="bt-1" class="list-group-item"><a class="ak" href="">Improve</a></li>
+            <li class="list-group-item"><a id="ask-btn" class="ak" href="#">Ask</a> </li>
+            <li class="list-group-item"><a id="answer-btn" class="ak"  href="#">Answer Question</a></li>
+            <li class="list-group-item"><a id="improve-btn" class="ak" href="#">Improve</a></li>
           </ul>
     </div>
 
-    <!-- <div class="input">
+    <div id="ask-input" class="input">
         <div class="input-group">
             <div class="input-group-prepend">
               <span class="input-group-text">Ask</span>
@@ -85,7 +85,7 @@
             <textarea class="form-control" aria-label="With textarea"></textarea>
           </div>
     </div>
-    <div class="input">
+    <div id="answer-input" class="input">
         <div class="input-group">
             <div class="input-group-prepend">
               <span class="input-group-text">Answer Question</span>
@@ -93,14 +93,14 @@
             <textarea class="form-control" aria-label="With textarea"></textarea>
           </div>
     </div>
-    <div class="input">
+    <div id="improve-input" class="input">
         <div class="input-group">
             <div class="input-group-prepend">
               <span class="input-group-text">Improve</span>
             </div>
             <textarea class="form-control" aria-label="With textarea"></textarea>
           </div>
-    </div> -->
+    </div>
 
     <div class="comment-section">
         <div id="comments" class="card">
@@ -143,6 +143,8 @@
   
    
     <script src="Javascript-files/nav-bar.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="Javascript-files/solutions.js"></script>
 
     <!-- <--bootstrap Script-->
 
